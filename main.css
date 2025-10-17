@@ -1,11 +1,11 @@
 .container {
-    text-align: center;
+    text-align: cen
     background-color: blanchedalmond;
 }
 .picture {
     width: 250px;
     height: auto;
-    border-radius: 20
+    border-radius: 200px;
 }
 .h3{
     border: 10px solid pink;  
