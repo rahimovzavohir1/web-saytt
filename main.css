@@ -1,5 +1,5 @@
 .container {
-    text-alin: center;
+    text-align: center;
     background-color: blanchedalmond;
 }
 .picture {
@@ -12,7 +12,7 @@
 .h3{
     border: 10px solid pink;  
     padding: 5px;             
-    width: 300px;              
+    width: 00px;              
     text-align: center; 
     margin: auto;
 }
